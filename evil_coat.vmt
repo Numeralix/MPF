@@ -1,0 +1,16 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models/VCP/clothes/evil_coat"
+	"$bumpmap" "models/VCP/clothes/evil_coat_n"
+	"$color2"	"[0.6 0.6 0.6]"
+	"$phong"	"1"
+	"$nocull"	"1"
+	"$phongexponent"	"0.5"
+	"$phongalbedotint"	"1"
+	"$phongboost"	"0.10"
+	"$phongfresnelranges"	"[5 7 8]"
+    "$lightwarptexture" 	"models/VCP/shared/clothes_wrp"
+	"$phongexponenttexture" "models/VCP/clothes/evil_coat_s"
+}
+
+
